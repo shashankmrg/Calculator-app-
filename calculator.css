@@ -1,0 +1,70 @@
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-image: url('https://th.bing.com/th/id/R.efe9cac51d1b602ae0a4304f2ca0097d?rik=oV%2fzBs8qrZwJEQ&riu=http%3a%2f%2fstochasticlabs.org%2fwp-content%2fuploads%2f2015%2f05%2fblack-background-html-1080x610.jpg&ehk=lCRWHyNR%2frrtaogj%2bpvhZiOw4wgPc8kopSOmxpDG3ko%3d&risl=&pid=ImgRaw&r=0'); */
+    background-image: url('Screenshot_23-8-2025_105612_www.bing.com.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
+}
+.allCalculates{
+    width: 500px;
+    background-color: black;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.btns{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    padding: 50px;
+    gap: 30px;
+    
+}
+button{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: hsl(0, 0%, 20%);
+    color: #fff;
+    border: none;
+    font-size: 50px;
+    cursor: pointer;
+    position: relative;
+}
+button:hover{
+    background-color: rgb(158, 147, 147);
+}
+button:active{
+    background-color: rgb(117, 95, 95);
+}
+input{
+    width: 100%;
+    background-color:rgb(46, 43, 43);
+    height: 90px;
+    border: none;
+    color: #fff;
+    font-size: 50px;
+    font-weight: bold;
+}
+.btn{
+    background-color: orange;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+.btn:hover{
+    background-color: rgb(226, 175, 79);;
+}
+.btn:active{
+    background-color: rgb(236, 188, 105);;
+}
+.btn-back{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
